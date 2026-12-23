@@ -1,5 +1,0 @@
-Junctions n=29, seed=42, 10 random trials per k (mean values)
- k  no-sensor beliefs  plan len  sensor beliefs  worst plan
- 2              241.1       6.7            29.1         6.3
- 4             6809.7       8.4            31.5         7.2
- 8           142474.8      10.2            32.4         8.4
